@@ -1,0 +1,14 @@
+id,amount,category,description,date,month,weekday,is_weekend
+1,1200.0,Rent,December rent,2026-12-01,2026-12,Tuesday,False
+2,45.5,Food,Groceries,2026-12-02,2026-12,Wednesday,False
+3,12.0,Transport,Metro card top-up,2026-12-02,2026-12,Wednesday,False
+4,18.75,Food,Lunch with team,2026-12-03,2026-12,Thursday,False
+5,60.0,Entertainment,Concert tickets,2026-12-05,2026-12,Saturday,True
+6,32.4,Food,Weekend brunch,2026-12-06,2026-12,Sunday,True
+7,25.0,Health,Pharmacy,2026-12-08,2026-12,Tuesday,False
+8,15.0,Transport,Taxi to airport,2026-12-09,2026-12,Wednesday,False
+9,89.99,Shopping,Running shoes,2026-12-10,2026-12,Thursday,False
+10,38.2,Food,Groceries,2026-12-12,2026-12,Saturday,True
+11,14.5,Entertainment,Movie night,2026-12-13,2026-12,Sunday,True
+12,22.0,Food,Dinner out,2026-12-14,2026-12,Monday,False
+13,950.0,Shopping,New laptop,2026-12-14,2026-12,Monday,False
